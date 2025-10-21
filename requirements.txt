@@ -1,0 +1,10 @@
+teradataml>=20.0.0.1
+teradataml-plus>=0.3.1
+teradatasql>=20.0.0.41
+openpyxl
+matplotlib
+seaborn
+catboost
+onnxmltools
+skl2onnx
+huggingface_hub
